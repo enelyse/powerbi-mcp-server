@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "powerbi-mcp"
+version = "0.1.0-alpha"
+description = "MCP server for controlling Power BI Desktop through Claude"
+authors = [{ name = "PowerBI MCP Server contributors" }]
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = [
+    "mcp>=1.0.0,<2.0.0",
+    "pythonnet>=3.0.0,<4.0.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/enelyse/powerbi-mcp"
+Documentation = "https://github.com/enelyse/powerbi-mcp#readme"
+Source = "https://github.com/enelyse/powerbi-mcp"
+Issues = "https://github.com/enelyse/powerbi-mcp/issues"
+
+[project.scripts]
+powerbi-mcp-server = "powerbi_mcp.server:main"
+
+[tool.setuptools.package-dir]
+"" = "src"
+
+[tool.setuptools.packages.find]
+where = ["src"]

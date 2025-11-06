@@ -1,0 +1,36 @@
+# Bytecode caches
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# IDE project settings
+.vscode/
+.idea/
+
+# macOS metadata
+.DS_Store
+
+# Windows metadata
+Thumbs.db
+
+# Logs
+*.log
+
+# Coverage and testing artifacts
+.pytest_cache/
+.mypy_cache/
+htmlcov/
+coverage.xml
+
+# Build artifacts
+build/
+dist/
+*.egg-info/

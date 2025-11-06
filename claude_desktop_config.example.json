@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "powerbi": {
+      "command": "powerbi-mcp-server",
+      "args": []
+    }
+  }
+}
