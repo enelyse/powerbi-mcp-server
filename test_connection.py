@@ -2,9 +2,12 @@
 """
 Test script to verify Power BI MCP server setup
 """
-
+from pathlib import Path
 import sys
 import os
+
+src_path = Path(__file__).parent / "src"
+sys.path.insert(0, str(src_path))
 
 def check_prerequisites():
     """Check if all prerequisites are installed."""
@@ -144,7 +147,7 @@ def test_dax_optimizer():
     print()
     
     try:
-        from dax_optimizer import DAXOptimizer
+        from powerbi_mcp.dax_optimizer import DAXOptimizer
         
         optimizer = DAXOptimizer()
         
